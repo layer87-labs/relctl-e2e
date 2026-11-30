@@ -1,3 +1,4 @@
 fix: handle empty input 1796045884822267895
 feat: add export 1796045896178165201
 docs: explain export 1796045907580054425
+feat(api)!: remove v1 endpoint 1796045927074995671
