@@ -5,3 +5,4 @@ unknown prefix is a patch 1797848947140064947
 feat!: rename command 1797848962539364165
 fix: override via comment 1797848981047190527
 fix: legacy comment prefix 1797848995989245749
+fix: pinned version 1797849016502971982
